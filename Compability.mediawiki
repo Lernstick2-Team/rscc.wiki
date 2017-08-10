@@ -3,31 +3,19 @@
 ! Win - Viewer
 ! Linux - Viewer
 ! Mac - Viewer
-! Tested by
-! Tested with server
-! Tested with viewer
 |-
 | Win - Server
-| 
-| 
-| 
-| 
-|
-|
+| Roland
+| Roland
+| Patrick
 |-
 | Linux - Server
+| Roland
 | 
-| 
-|
-|
-|
 |
 |-
 | Mac - Server
 | 
 | 
-|
 | 
-|
-|
 |}
