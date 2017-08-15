@@ -19,3 +19,6 @@
 | 
 | 
 |}
+
+To connect to Windows-Server the Viewer needs the following options: -PreferredEncoding hextile -AutoSelect=0
+Windows-Server should be started with following Preferences: -SecurityTypes=none -Log=*:stderr:1 -DisableClose -DisableOptions
