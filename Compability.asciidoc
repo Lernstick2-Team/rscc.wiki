@@ -6,11 +6,11 @@
 |-
 | Win - Server
 | Roland
-| Roland !http://photos.gograph.com/thumbs/CSP/CSP814/k8143580.jpg!
+| Roland image::!http://photos.gograph.com/thumbs/CSP/CSP814/k8143580.jpg![check]
 | Patrick
 |-
 | Linux - Server
-| Roland !http://photos.gograph.com/thumbs/CSP/CSP814/k8143580.jpg!
+| Roland image::!http://photos.gograph.com/thumbs/CSP/CSP814/k8143580.jpg![check]
 | 
 |
 |-
